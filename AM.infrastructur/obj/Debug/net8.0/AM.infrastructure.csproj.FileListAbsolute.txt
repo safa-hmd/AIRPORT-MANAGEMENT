@@ -1,0 +1,14 @@
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\bin\Debug\net8.0\AM.infrastructure.deps.json
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\bin\Debug\net8.0\AM.infrastructure.runtimeconfig.json
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\bin\Debug\net8.0\AM.infrastructure.dll
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\bin\Debug\net8.0\AM.infrastructure.pdb
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\AM.infrastructure.csproj.AssemblyReference.cache
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\AM.infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\AM.infrastructure.AssemblyInfoInputs.cache
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\AM.infrastructure.AssemblyInfo.cs
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\AM.infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\AM.infrastructure.dll
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\refint\AM.infrastructure.dll
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\AM.infrastructure.pdb
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\AM.infrastructure.genruntimeconfig.cache
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.infrastructur\obj\Debug\net8.0\ref\AM.infrastructure.dll

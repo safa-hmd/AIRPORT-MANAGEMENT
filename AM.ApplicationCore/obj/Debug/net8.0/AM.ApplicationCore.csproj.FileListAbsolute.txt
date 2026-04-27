@@ -1,0 +1,12 @@
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.deps.json
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.dll
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.pdb
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfoInputs.cache
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfo.cs
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.CoreCompileInputs.cache
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.dll
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\refint\AM.ApplicationCore.dll
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.pdb
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\ref\AM.ApplicationCore.dll
+C:\Users\hamdi\Documents\4eme anneé software\2 sem\.Net\AIRPORT MANAGEMENT\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.AssemblyReference.cache
